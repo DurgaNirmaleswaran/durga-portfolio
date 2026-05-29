@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Durga Nirmaleswaran portfolio preview">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="940" cy="120" r="280" fill="url(#glow)"/>
+  <circle cx="170" cy="520" r="260" fill="#7c3aed" opacity="0.18"/>
+  <text x="90" y="205" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="6">AI/ML • NLP/RAG • DATA VISUALIZATION</text>
+  <text x="90" y="310" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="70" font-weight="800">Durga Nirmaleswaran</text>
+  <text x="90" y="395" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="34">Building intelligent systems that connect data,</text>
+  <text x="90" y="442" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="34">language, and visual understanding.</text>
+</svg>

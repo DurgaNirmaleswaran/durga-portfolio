@@ -1,0 +1,27 @@
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint:links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "tailwindcss": "latest",
+    "@tailwindcss/postcss": "latest",
+    "postcss": "latest",
+    "autoprefixer": "latest"
+  },
+  "type": "module",
+  "name": "durga-nirmaleswaran-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio for Durga Nirmaleswaran focused on AI/ML, NLP, RAG, data visualization, and research engineering."
+}
